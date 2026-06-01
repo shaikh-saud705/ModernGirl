@@ -1,0 +1,5 @@
+# moderngirl runtime dependencies.
+# Parsing (Module 1) and grading (Module 2) use only the Python standard library.
+# rich is used by the CLI (Module 3) for the terminal report; the tool falls back
+# to plain text if it is not installed, but rich makes the output much nicer.
+rich>=13.0

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moderngirl"
+version = "0.1.0"
+description = "Grade your AI chat-history exports locally with an Ollama model."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["ai", "ollama", "llm", "chat", "grading", "cli", "local", "privacy"]
+dependencies = ["rich>=13.0"]
+
+[project.urls]
+Homepage = "https://github.com/yourname/moderngirl"
+
+# Flat single-file modules (parser.py, grader.py, cli.py) at the repo root.
+[tool.setuptools]
+py-modules = ["parser", "grader", "cli"]
+
+# Installs an `moderngirl` command that calls cli.main().
+[project.scripts]
+moderngirl = "cli:main"
